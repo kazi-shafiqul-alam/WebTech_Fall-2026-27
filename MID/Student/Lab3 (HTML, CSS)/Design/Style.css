@@ -1,0 +1,117 @@
+*{
+    box-sizing: content-box;
+}
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    color: black;
+    background-color: aliceblue;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+#logo{
+    display: block;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 10px auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+h1{
+    text-align: center;
+    color: blue;
+    border-bottom: 3px solid;
+    padding-bottom: 10px;
+}
+video{
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    height: auto;
+    border-radius: 10px;
+}
+fieldset{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+legend{
+    background-color: bisque;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+td{
+    padding: 8px 6px;
+    vertical-align: top;
+}
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="file"],
+select,
+textarea{
+    width: 90%;
+    padding: 8px 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 16px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: snow;
+}
+textarea{
+    height: 100px;
+}
+input[type="radio"],
+input[type="checkbox"]{
+    margin: 10px 4px 0 10px;
+    accent-color: black;
+}
+input[type="submit"],
+input[type="reset"]{
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+#submit,
+#reset{
+    color: white;
+    background-color: black;
+    width: 35%;
+}
+#submit:hover,
+#reset:hover{
+    background-color: skyblue;
+}
+.menu a{
+    display: block;
+    padding: 10px 16px;
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.menu a:hover,
+.menu a.active{
+    background-color: skyblue;
+}
+.submenu{
+    display: none;
+}
+.dropdown:hover .submenu,
+.dropdown:focus-within .submenu{
+    display: block;
+}

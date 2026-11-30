@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../Design/Style.css">
+        <script src="../JS/script.js" defer></script>
+        <title> Student Registration Form </title>
+    </head>
+    <body>
+        <div class="container">
+        <img src="../../Media/logo.png" id="logo" height="100" alt="AIUB Logo">
+        <div class="header">
+            <h1> Student Registration Form </h1>
+        </div>
+        <div class="topnav">
+            <a href="https://www.aiub.edu/"> AIUB Home </a>
+            <a href="https://portal.aiub.edu/"> AIUB Portal </a>
+        </div>
+        <video id="tour" width="400" height="225" controls poster="../../Media/Yolo21.png">
+            <source src="../../Media/AIUB Virtual Tour _ 2021.mp4" type="video/mp4">
+        </video>
+        <form>
+            <fieldset>
+                <legend> Student Personal Information </legend>
+                <table>
+                    <tr>
+                        <td> <label for="StudentName"> Student Name : </label> </td>
+                        <td> <input type="text" name="StudentName" id="StudentName" placeholder="Enter Your Name" required> </td>
+                    </tr>
+                    <tr>
+                        <td> <label for="StudentAge"> Student Age : </label> </td>
+                        <td> <input type="number" name="StudentAge" id="StudentAge" placeholder="Enter Your Age"> </td>
+                    </tr>
+                    <tr>
+                        <td> <label for="StudentEmail"> Student Email : </label> </td>
+                        <td> <input type="email" name="StudentEmail" id="StudentEmail" placeholder="Enter Your Email"> </td>
+                    </tr>
+                    <tr>
+                        <td> Gender : </td>
+                        <td> <input type="radio" name="gender" id="Male" value="Male"> <label for="Male">Male</label>
+                            <input type="radio" name="gender" id="Female" value="Female"> <label for="Female">Female</label> </td>
+                    </tr>
+                    <tr>
+                        <td> <label for="StudentDoc"> Student Document : </label> </td>
+                        <td> <input type="file" name="StudentDoc" id="StudentDoc"> </td>
+                    </tr>
+                    <tr>
+                        <td> <label for="DOB"> DOB : </label> </td>
+                        <td> <input type="date" name="DOB" id="DOB"> </td>
+                    </tr>
+                    <tr>
+                        <td> <label for="Address"> Address : </label> </td>
+                        <td> <textarea name="Address" id="Address" cols="20" rows="5" style="resize: none;"></textarea> </td>
+                    </tr>
+                    <tr>
+                        <td> <label for="Citizen"> Citizenship : </label> </td>
+                        <td> <select name="Citizen" id="Citizen">
+                                <option value=""> Select Country </option>
+                                <option value="BD"> Bangladesh </option>
+                                <option value="USA"> USA </option>
+                                <option value="UK"> UK </option>
+                            </select> </td>
+                    </tr>
+                    <tr>
+                        <td> <span id="Department"> Department : </span> </td>
+                        <td> <input type="checkbox" name="dept" id="DeptCSE" value="CSE"> <label for="DeptCSE">CSE</label>
+                            <input type="checkbox" name="dept" id="DeptEEE" value="EEE"> <label for="DeptEEE">EEE</label>
+                            <input type="checkbox" name="dept" id="DeptBBA" value="BBA"> <label for="DeptBBA">BBA</label> </td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend> User Info </legend>
+                <table>
+                    <tr>
+                        <td> <label for="username"> User Name : </label> </td>
+                        <td> <input type="text" name="username" id="username"> </td>
+                    </tr>
+                    <tr>
+                        <td> <label for="password"> Password : </label> </td>
+                        <td> <input type="password" name="password" id="password"> </td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+            <input type="submit" id="submit" value="Signup">
+            <input type="reset" id="reset" value="Reset">
+        </form>
+        </div>
+        <div class="footer">
+            <h5> Created By Kazi Shafiqul Alam </h5>
+        </div>
+    </body>
+</html>
